@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Affirmations</string>
+    <string name="affirmation1">Soy fuerte.</string>
+    <string name="affirmation2">Creo en mí mismo.</string>
+    <string name="affirmation3">Cada día es una nueva oportunidad de crecer.</string>
+    <string name="affirmation4">Cada día es una nueva oportunidad de aprender.</string>
+    <string name="affirmation5">Tengo mucho de lo que estar agradecido.</string>
+    <string name="affirmation6">Vienen siempre buenas cosas a mi vida.</string>
+    <string name="affirmation7">Me esperan nuevas oportunidades.</string>
+    <string name="affirmation8">Tengo coraje para seguir.</string>
+    <string name="affirmation9">Las cosas se desenvolverán en el momento preciso.</string>
+    <string name="affirmation10">Estaré presente en los momentos de hoy.</string>
+</resources>
