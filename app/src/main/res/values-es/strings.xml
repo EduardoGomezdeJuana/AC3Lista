@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Affirmations</string>
+    <string name="app_name">AC3Lista</string>
+    <string name="sca_name">Sentencias</string>
     <string name="affirmation1">Soy fuerte.</string>
     <string name="affirmation2">Creo en mí mismo.</string>
     <string name="affirmation3">Cada día es una nueva oportunidad de crecer.</string>

@@ -27,5 +27,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "Affirmations"
+rootProject.name = "AC3Lista"
 include(":app")
