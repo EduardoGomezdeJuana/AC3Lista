@@ -45,14 +45,11 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.font.FontStyle
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.affirmations.data.Datasource
 import com.example.affirmations.model.Affirmation
 import com.example.affirmations.ui.theme.AffirmationsTheme
-import com.example.affirmations.ui.theme.Montserrat
 
 class MainActivity : ComponentActivity() {
 
@@ -91,9 +88,7 @@ fun AffirmationsApp() {
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(
                             text = stringResource(R.string.sca_name),
-                            fontFamily = Montserrat,
-                            fontWeight = FontWeight.Bold,
-                            fontStyle = FontStyle.Italic,
+                            style = MaterialTheme.typography.headlineSmall,
                         )
                     }
                 },
@@ -135,7 +130,7 @@ fun AffirmationCard(affirmation: Affirmation, modifier: Modifier = Modifier) {
                 text = LocalContext.current.getString(affirmation.stringResourceId),
                 color = MaterialTheme.colorScheme.primary,
                 modifier = Modifier.padding(16.dp),
-                style = MaterialTheme.typography.headlineSmall,
+                style = MaterialTheme.typography.bodyLarge,
             )
         }
     }
